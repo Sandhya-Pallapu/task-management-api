@@ -80,7 +80,7 @@ You need JDK 25 and MySQL 8.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/task-management-api.git
+   git clone https://github.com/YSandhya-Pallapu/task-management-api.git
    cd task-management-api
    ```
 
